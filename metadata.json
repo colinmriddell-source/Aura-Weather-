@@ -1,0 +1,6 @@
+{
+  "name": "Aura Weather",
+  "description": "A state-of-the-art, hyper-accurate weather app featuring interactive time-range forecasts, custom micro-climate metrics, and intelligent Gemini AI advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
